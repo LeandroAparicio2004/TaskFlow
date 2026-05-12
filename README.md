@@ -87,7 +87,9 @@ http://localhost:5173
 ```
 http://localhost:8000/docs
 ```
+## Inspiración
 
+El motor backend de este proyecto está basado en [E-Commerce API & Notification Microservice](https://github.com/LeandroAparicio2004/ecommerce-microservice-api), un proyecto previo que sirvió como base arquitectónica para TaskFlow.
 
 ## Autor
 
